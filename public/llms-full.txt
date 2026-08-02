@@ -2,13 +2,13 @@
 
 Press2Play is an online gaming platform that provides users with access to a variety of games. The brand has a gaming-focused identity with an energetic and engaging atmosphere aimed at gamers and gaming enthusiasts. The platform name itself reflects instant action and play, suggesting a fast-paced, accessible gaming experience.
 
-Source: https://press2play-3e84919a.zappy5.app
+Source: https://example.com
 
 ---
 
 ## היכנס לעולם המשחקים בלחיצת כפתור — Press2Play
 
-URL: https://press2play-3e84919a.zappy5.app
+URL: https://example.com
 Description: פלטפורמת הגיימינג Press2Play מזמינה אותך לגלות ספריית משחקים דיגיטליים ענקית, חוויית PlayStation 5 חלקה וקהילה אנרגטית. הצטרף עכשיו ושחק בלי גבולות.
 
 היכנס לעולם המשחקים בלחיצת כפתור — Press2Play
@@ -475,7 +475,7 @@ Press2Play עוזרת לשחקנים לעבור מסקרנות למשחק פעי
 
 ## תפוס את השלט והתחיל לשחק עכשיו — Press2Play
 
-URL: https://press2play-3e84919a.zappy5.app/game-access
+URL: https://example.com/game-access
 Description: גישה מיידית לקטלוג משחקי PlayStation 5 ומשחקים דיגיטליים מעודכנים. ב-Press2Play תוכל לבחור, להוריד ולשחק בשניות. אל תחמיץ את ההזדמנות להתחיל עכשיו.
 
 תפוס את השלט והתחיל לשחק עכשיו — Press2Play
@@ -892,7 +892,7 @@ CTAs ברורים
 
 ## הצטרף לזירה עם גיימרים כמוך — Press2Play
 
-URL: https://press2play-3e84919a.zappy5.app/community
+URL: https://example.com/community
 Description: קהילת הגיימינג של Press2Play מחכה לך עם טורנירים, שיתופי פעולה ודיונים על PlayStation 5 ומשחקים דיגיטליים. בוא להיות חלק מהאקשן ולהכיר חברים חדשים למשחק.
 
 הצטרף לזירה עם גיימרים כמוך — Press2Play
@@ -1290,7 +1290,7 @@ Press2Play מדברת אל גיימרים שמחפשים בידור מיידי, 
 
 ## כל התשובות שישדרגו לך את המשחק — Press2Play
 
-URL: https://press2play-3e84919a.zappy5.app/faq
+URL: https://example.com/faq
 Description: שאלות נפוצות על פלטפורמת Press2Play: מהתקנת משחקים דיגיטליים ועד תאימות ל-PlayStation 5. קבל מענה מהיר לכל מה שאתה צריך לדעת לפני שאתה נכנס למשחק.
 
 כל התשובות שישדרגו לך את המשחק — Press2Play
@@ -1655,7 +1655,7 @@ Press2Play היא פלטפורמת גיימינג מקוונת שמרכזת עב
 
 ## דבר איתנו ונעיף את החוויה קדימה — Press2Play
 
-URL: https://press2play-3e84919a.zappy5.app/contact
+URL: https://example.com/contact
 Description: צריך עזרה עם גישה למשחקים דיגיטליים או חיבור ל-PlayStation 5? צוות Press2Play זמין לענות לך במהירות. פנה אלינו עכשיו וקבל שירות אישי שידליק את המשחק שלך.
 
 דבר איתנו ונעיף את החוויה קדימה — Press2Play
@@ -2003,7 +2003,7 @@ Press2Play כאן כדי לחבר אתכם לעולם הגיימינג. שחקנ
 
 ## מוצרים
 
-URL: https://press2play-3e84919a.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - Press2Play
 
 מוצרים - Press2Play
@@ -2409,7 +2409,7 @@ Description: המוצרים שלנו - Press2Play
 
 ## עגלת קניות
 
-URL: https://press2play-3e84919a.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - Press2Play
@@ -2657,7 +2657,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://press2play-3e84919a.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - Press2Play
@@ -3091,7 +3091,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://press2play-3e84919a.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - Press2Play
@@ -3346,7 +3346,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://press2play-3e84919a.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - Press2Play
@@ -3756,7 +3756,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://press2play-3e84919a.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - Press2Play
@@ -4028,7 +4028,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://press2play-3e84919a.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - Press2Play
@@ -4329,7 +4329,7 @@ Press2Play מחויבת לשביעות רצון לקוחותיה. מדיניות
 
 ## פרטי המוצר
 
-URL: https://press2play-3e84919a.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - Press2Play
 
 פרטי המוצר - Press2Play
@@ -4579,7 +4579,7 @@ Description: פרטי המוצר - Press2Play
 
 ## מוצרים
 
-URL: https://press2play-3e84919a.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - Press2Play
 
 מוצרים - Press2Play
@@ -4853,7 +4853,7 @@ Description: מוצרים - Press2Play
 
 ## מדיניות פרטיות
 
-URL: https://press2play-3e84919a.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -5130,7 +5130,7 @@ Press2Play ("החברה", "אנו", "שלנו") מחויבת להגן על פר�
 
 ## הצהרת נגישות
 
-URL: https://press2play-3e84919a.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5416,7 +5416,7 @@ Press2Play מחויבת להנגיש את השירותים לכלל הציבור
 
 ## תנאי שימוש
 
-URL: https://press2play-3e84919a.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5721,7 +5721,7 @@ Press2Play מספקת Gaming דרך האתר. השירותים כפופים לת
 
 ## תודה - Press2Play
 
-URL: https://press2play-3e84919a.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: Press2Play - תודה - Press2Play
 
 תודה - Press2Play

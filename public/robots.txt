@@ -50,4 +50,4 @@ Allow: /
 User-agent: MistralAI-User
 Allow: /
 
-Sitemap: https://press2play-3e84919a.zappy5.app/sitemap.xml
+Sitemap: https://example.com/sitemap.xml
