@@ -1,0 +1,109 @@
+# Press2Play — Generative Engine Optimization Map
+
+> Press2Play is an online gaming platform that provides users with access to a variety of games. The brand has a gaming-focused identity with an energetic and engaging atmosphere aimed at gamers and gaming enthusiasts. The platform name itself reflects instant action and play, suggesting a fast-paced, accessible gaming experience.
+
+---
+
+## Pages
+
+### בית
+https://press2play-3e84919a.zappy5.app
+פלטפורמת הגיימינג Press2Play מזמינה אותך לגלות ספריית משחקים דיגיטליים ענקית, חוויית PlayStation 5 חלקה וקהילה אנרגטית. הצטרף עכשיו ושחק בלי גבולות.
+
+### גישה למשחק
+https://press2play-3e84919a.zappy5.app/game-access
+גישה מיידית לקטלוג משחקי PlayStation 5 ומשחקים דיגיטליים מעודכנים. ב-Press2Play תוכל לבחור, להוריד ולשחק בשניות. אל תחמיץ את ההזדמנות להתחיל עכשיו.
+
+### קהילה
+https://press2play-3e84919a.zappy5.app/community
+קהילת הגיימינג של Press2Play מחכה לך עם טורנירים, שיתופי פעולה ודיונים על PlayStation 5 ומשחקים דיגיטליים. בוא להיות חלק מהאקשן ולהכיר חברים חדשים למשחק.
+
+### שאלות נפוצות
+https://press2play-3e84919a.zappy5.app/faq
+שאלות נפוצות על פלטפורמת Press2Play: מהתקנת משחקים דיגיטליים ועד תאימות ל-PlayStation 5. קבל מענה מהיר לכל מה שאתה צריך לדעת לפני שאתה נכנס למשחק.
+
+### צור קשר
+https://press2play-3e84919a.zappy5.app/contact
+צריך עזרה עם גישה למשחקים דיגיטליים או חיבור ל-PlayStation 5? צוות Press2Play זמין לענות לך במהירות. פנה אלינו עכשיו וקבל שירות אישי שידליק את המשחק שלך.
+
+### Products
+https://press2play-3e84919a.zappy5.app/products
+המוצרים שלנו - Press2Play
+
+### Cart
+https://press2play-3e84919a.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://press2play-3e84919a.zappy5.app/checkout
+תשלום
+
+### Login
+https://press2play-3e84919a.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://press2play-3e84919a.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://press2play-3e84919a.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://press2play-3e84919a.zappy5.app/product/:slug
+פרטי המוצר - Press2Play
+
+### Category
+https://press2play-3e84919a.zappy5.app/category/:slug
+מוצרים - Press2Play
+
+### תודה - Press2Play
+https://press2play-3e84919a.zappy5.app/thank-you
+Press2Play - תודה - Press2Play
+
+## Legal & Policy
+
+### Privacy Policy
+https://press2play-3e84919a.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://press2play-3e84919a.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://press2play-3e84919a.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Press2Play
+Press2Play is an online gaming platform that provides users with access to a variety of games. The brand has a gaming-focused identity with an energetic and engaging atmosphere aimed at gamers and gaming enthusiasts. The platform name itself reflects instant action and play, suggesting a fast-paced, accessible gaming experience.
+
+## Target Audience
+- gamers
+- גיימרים כבדים
+- גיימרים מזדמנים
+- חובבי ספורט אלקטרוני
+
+## Industry
+Gaming
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://press2play-3e84919a.zappy5.app/sitemap.xml
+- Robots: https://press2play-3e84919a.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://press2play-3e84919a.zappy5.app/llms-full.txt
+- Products (JSON): https://press2play-3e84919a.zappy5.app/products.json
+- Products (Google Merchant RSS): https://press2play-3e84919a.zappy5.app/product-feed.xml
